@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sushi\\Desktop\\Profe.Arcides\\expos\\nojequejeto10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA3DCDDD-4EC2-429B-8EAB-AD6D5A51DF61}|nojequejeto10\\nojequejeto10.csproj|c:\\users\\sushi\\desktop\\profe.arcides\\expos\\nojequejeto10\\nojequejeto10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA3DCDDD-4EC2-429B-8EAB-AD6D5A51DF61}|nojequejeto10\\nojequejeto10.csproj|solutionrelative:nojequejeto10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sushi\\Desktop\\Profe.Arcides\\expos\\nojequejeto10\\nojequejeto10\\Program.cs",
+              "RelativeDocumentMoniker": "nojequejeto10\\Program.cs",
+              "ToolTip": "C:\\Users\\Sushi\\Desktop\\Profe.Arcides\\expos\\nojequejeto10\\nojequejeto10\\Program.cs",
+              "RelativeToolTip": "nojequejeto10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T15:44:42.589Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
