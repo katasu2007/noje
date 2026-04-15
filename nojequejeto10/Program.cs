@@ -11,6 +11,7 @@ namespace nojequejeto10
         static void Main(string[] args)
         {
             Console.WriteLine("ola papoi");
+            Console.WriteLine("Joder");
         }
     }
 }
